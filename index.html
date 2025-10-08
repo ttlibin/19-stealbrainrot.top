@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steal Brainrot - Fast-Paced Multiplayer Heist Game | stealbrainrot.top</title>
+    <meta name="description" content="Play Steal Brainrot - the ultimate multiplayer heist game where you collect rare Brainrot memes, steal from other players, and build your wealth. Experience Tralalero Tralala and Cappuccino Assassino characters in this addictive browser game.">
+    <meta name="keywords" content="Steal Brainrot, Steal Brainrot Online, Brainrot memes, Tralalero Tralala, Cappuccino Assassino, multiplayer heist game, browser game, HTML5 game, Unity WebGL, online gaming, meme game">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Steal Brainrot - Ultimate Multiplayer Heist Game">
+    <meta property="og:description" content="Collect rare Brainrot memes, steal from other players, and build your wealth in this addictive multiplayer game.">
+    <meta property="og:image" content="https://stealbrainrot.top/images/og-image.jpg">
+    <meta property="og:url" content="https://stealbrainrot.top">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/meme-animations.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon-rainbow.svg">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-J0F6BSTWT7"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-J0F6BSTWT7');
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>Steal Brainrot</h1>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#game" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#guide" class="nav-link">How to Play</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Game Section - Moved to top for immediate access -->
+    <section id="game" class="game-section">
+        <div class="container">
+            <h2 class="section-title meme-rainbow-text meme-text-shadow">🎮 Play Steal Brainrot</h2>
+            
+            <div class="game-container">
+                <div class="game-iframe-wrapper">
+                    <!-- Dark overlay for better text visibility - only show when game starts -->
+                    <div class="game-mask-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)); border-radius: 25px; z-index: 1; opacity: 0; pointer-events: none;"></div>
+                    <!-- Play Now Button - Centered in iframe container -->
+                    <div class="play-now-overlay" style="z-index: 10;">
+                        <button class="play-now-btn meme-hover-explosion" onclick="startGame()">
+                            🎮 PLAY NOW
+                        </button>
+                    </div>
+                    <iframe 
+                        src="https://st.8games.net/7/8g/igra-ukradi-brejnrot-onlajn/" 
+                        title="Steal Brainrot Game"
+                        class="game-iframe"
+                        style="opacity: 0; z-index: 1;"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+            
+            <!-- Game Controls - Moved below game container -->
+            <div class="game-controls-section">
+                <h3 class="meme-rainbow-text">🎮 Game Controls</h3>
+                <div class="controls-grid">
+                    <div class="control-item">
+                        <strong class="meme-text-glow">🖥️ Desktop:</strong>
+                        <ul>
+                            <li>WASD = Move</li>
+                            <li>Space = Jump</li>
+                            <li>E = Interact</li>
+                        </ul>
+                    </div>
+                    <div class="control-item">
+                        <strong class="meme-text-glow">📱 Mobile:</strong>
+                        <ul>
+                            <li>Joystick = Move</li>
+                            <li>Swipe = Look around</li>
+                            <li>Arrow = Jump</li>
+                            <li>Hand = Interact</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title meme-rainbow-text meme-text-shadow">Steal Brainrot</h1>
+                <h2 class="hero-subtitle meme-text-glow">The Ultimate Multiplayer Heist Experience</h2>
+                <p class="hero-description">
+                    Collect rare Brainrot memes like Tralalero Tralala and Cappuccino Assassino. 
+                    Steal from other players, build your wealth, and climb the leaderboard in this 
+                    fast-paced multiplayer heist game.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#game" class="btn btn-primary meme-hover-explosion">🎮 Play Now</a>
+                    <a href="#guide" class="btn btn-secondary meme-hover-dance">📖 Learn How</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is Section -->
+    <section id="what-is" class="what-is-section">
+        <div class="container">
+            <h2 class="section-title">What is Steal Brainrot?</h2>
+            <div class="content-grid">
+                <div class="content-text">
+                    <p class="lead">
+                        <strong>Steal Brainrot</strong> is a revolutionary fast-paced multiplayer heist game 
+                        that has taken the gaming world by storm. This addictive browser-based game combines 
+                        strategy, competition, and social interaction in a unique package that keeps players 
+                        engaged for hours.
+                    </p>
+                    <p>
+                        The core concept revolves around collecting rare <strong>Brainrot memes</strong> like the 
+                        iconic <strong>Tralalero Tralala</strong> and <strong>Cappuccino Assassino</strong> characters, 
+                        straight from the popular Italian Brainrot Clicker Game universe.
+                    </p>
+                    <p>
+                        In <strong>Steal Brainrot</strong>, players must balance greed and caution as they 
+                        build their wealth through strategic collection and theft. The game features an endless 
+                        conveyor of marching meme prisoners, where players can purchase <strong>Brainrots</strong> 
+                        or take the more thrilling route of raiding other players' bases to steal their precious collections.
+                    </p>
+                </div>
+                <div class="content-image">
+                    <img src="images/brainrot-characters/tralalero-tralala.png" alt="Tralalero Tralala Character" class="character-image">
+                    <img src="images/brainrot-characters/cappuccino-assassino.png" alt="Cappuccino Assassino Character" class="character-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Game Features That Make Steal Brainrot Unique</h2>
+            <div class="features-grid">
+                <div class="feature-card meme-hover-chaos">
+                    <div class="feature-icon">🏰</div>
+                    <h3 class="meme-rainbow-text">Dynamic Base Building and Defense System</h3>
+                    <p>
+                        Players can construct and upgrade their bases to house their precious 
+                        <strong>Brainrot</strong> collections. The defense system includes locks, 
+                        temporary shields, and traps that provide crucial protection against would-be thieves.
+                    </p>
+                </div>
+                <div class="feature-card meme-hover-explosion">
+                    <div class="feature-icon">⚔️</div>
+                    <h3 class="meme-rainbow-text">Strategic Raiding Mechanics</h3>
+                    <p>
+                        The heart of <strong>Steal Brainrot</strong> lies in its sophisticated 
+                        raiding system. Players can sneak into other players' bases, but stealing comes 
+                        with significant risks and consequences.
+                    </p>
+                </div>
+                <div class="feature-card meme-hover-dance">
+                    <div class="feature-icon">🔄</div>
+                    <h3 class="meme-rainbow-text">Rebirth System for Long-term Progression</h3>
+                    <p>
+                        The rebirth mechanic allows players to reset their progress in exchange for 
+                        permanent rewards and enhanced capabilities, ensuring long-term progression goals.
+                    </p>
+                </div>
+                <div class="feature-card meme-hover-glitch">
+                    <div class="feature-icon">🌍</div>
+                    <h3 class="meme-rainbow-text">Global Multiplayer Competition</h3>
+                    <p>
+                        With players from around the world competing for the same <strong>Brainrots</strong>, 
+                        <strong>Steal Brainrot</strong> creates a truly global gaming experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Play Section -->
+    <section id="guide" class="guide-section">
+        <div class="container">
+            <h2 class="section-title">How to Play Steal Brainrot: Complete Guide</h2>
+            <div class="guide-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Getting Started</h3>
+                        <p>
+                            When you first enter <strong>Steal Brainrot</strong>, you'll begin with a 
+                            modest amount of in-game currency. Your first decision is crucial: purchase a 
+                            <strong>Brainrot</strong> from the endless conveyor belt or dive straight into 
+                            the chaos by raiding another player's base.
+                        </p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Building Your Collection</h3>
+                        <p>
+                            Once you acquire your first <strong>Brainrot</strong>, place it proudly on a 
+                            pillar in your base. This placement generates passive income, allowing you to 
+                            purchase more <strong>Brainrots</strong> and expand your collection.
+                        </p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Mastering the Art of Theft</h3>
+                        <p>
+                            Stealing in <strong>Steal Brainrot</strong> requires careful planning 
+                            and execution. You must slip into unlocked bases, carry the prize on your back, 
+                            and haul it to your own collection.
+                        </p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Defense Strategies</h3>
+                        <p>
+                            Protecting your collection is just as important as expanding it. Use locks to 
+                            secure your base, deploy temporary shields for emergency protection, and stay 
+                            vigilant for incoming threats.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Play Section -->
+    <section id="why-play" class="why-play-section">
+        <div class="container">
+            <h2 class="section-title">Why Steal Brainrot is the Ultimate Gaming Experience</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <h3>Unmatched Social Dynamics</h3>
+                    <p>
+                        Unlike traditional tycoon games, <strong>Steal Brainrot</strong> creates 
+                        genuine social tension. The sight of other players standing outside your base, 
+                        watching and deciding whether to make their move, creates an atmosphere of unease 
+                        and excitement that few games can match.
+                    </p>
+                </div>
+                <div class="reason-card">
+                    <h3>Perfect Balance of Risk and Reward</h3>
+                    <p>
+                        Every action in <strong>Steal Brainrot</strong> carries consequences. 
+                        The risk of losing your hard-earned <strong>Brainrots</strong> creates genuine 
+                        stakes, while the potential rewards of successful heists provide incredible satisfaction.
+                    </p>
+                </div>
+                <div class="reason-card">
+                    <h3>Cultural Relevance and Meme Integration</h3>
+                    <p>
+                        The game's integration of popular <strong>Brainrot memes</strong> like 
+                        <strong>Tralalero Tralala</strong> and <strong>Cappuccino Assassino</strong> creates 
+                        an immediate connection with players familiar with internet culture.
+                    </p>
+                </div>
+                <div class="reason-card">
+                    <h3>Accessibility Across All Devices</h3>
+                    <p>
+                        Built on <strong>HTML5 (Unity WebGL)</strong> technology, 
+                        <strong>Steal Brainrot</strong> runs smoothly on desktop computers, 
+                        mobile phones, and tablets.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions About Steal Brainrot</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What makes Steal Brainrot different from other multiplayer games?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            <strong>Steal Brainrot</strong> combines the strategic depth of tycoon games 
+                            with the social dynamics of multiplayer competition. The unique <strong>Brainrot</strong> 
+                            collection system and the constant threat of theft create an experience unlike any other 
+                            game in the market.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I protect my Brainrots from being stolen?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                        Protection in <strong>Steal Brainrot</strong> requires a multi-layered approach. 
+                        Use locks to secure your base, deploy temporary shields for emergency protection, and 
+                        stay active to respond to theft attempts. Remember, shields only last sixty seconds, 
+                        so timing is crucial.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is Steal Brainrot free to play?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, <strong>Steal Brainrot</strong> is completely free to play. The game is 
+                            accessible through any modern web browser without requiring downloads or installations.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I play Steal Brainrot on mobile devices?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Absolutely! <strong>Steal Brainrot</strong> is fully optimized for mobile devices, 
+                            tablets, and desktop computers. The game's <strong>HTML5 (Unity WebGL)</strong> technology 
+                            ensures smooth performance across all platforms.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are some tips for success in Steal Brainrot?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>
+                            Success in <strong>Steal Brainrot</strong> requires balancing greed and caution. 
+                            Start by building a solid foundation with purchased <strong>Brainrots</strong>, then 
+                            gradually venture into raiding. Always be prepared to defend your collection, and don't 
+                            be afraid to use the rebirth system when you've accumulated significant wealth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Steal Brainrot</h3>
+                    <p>The ultimate multiplayer heist game experience.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#game">Play Game</a></li>
+                        <li><a href="#guide">How to Play</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Game Info</h4>
+                    <ul>
+                        <li>Rating: 9.1/10</li>
+                        <li>Players: 460K+</li>
+                        <li>Platform: Browser</li>
+                        <li>Technology: HTML5</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 stealbrainrot.top - All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/game-integration.js"></script>
+    <script src="js/seo-tracking.js"></script>
+</body>
+</html>
